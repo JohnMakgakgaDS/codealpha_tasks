@@ -1,6 +1,5 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
-import 'package:music_generator_app/utils/constants.dart';
 
 class ApiService {
   final String baseUrl = 'http://localhost:5000'; // Change to your server IP
