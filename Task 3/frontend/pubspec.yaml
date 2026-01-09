@@ -1,0 +1,30 @@
+name: music_generator_app
+description: AI Music Generation App
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  provider: ^6.0.0
+  audioplayers: ^5.2.1
+  flutter_svg: ^2.0.7
+  url_launcher: ^6.1.10
+  file_picker: ^5.3.3
+  path_provider: ^2.0.15
+  permission_handler: ^10.4.3
+  animations: ^2.0.7
+  fl_chart: ^0.65.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
